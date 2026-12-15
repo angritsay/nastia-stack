@@ -1,0 +1,15 @@
+{
+  "name": "Tidepool",
+  "handle": "@tidepool.example",
+  "font": "Inter",
+  "mark": "dot",
+  "colors": {
+    "bg": "#F3F7F8",
+    "ink": "#0E2A33",
+    "grey": "#6B8A93",
+    "accent": "#1F8FA6",
+    "glow1": "#9FE0EE",
+    "glow2": "#FFD7A8",
+    "on_photo": "#FFF3A3"
+  }
+}

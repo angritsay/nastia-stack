@@ -1,0 +1,11 @@
+{
+  "case": "lower",
+  "punctuation": "none",
+  "emoji": "no",
+  "wordsPerLine": 3,
+  "highlight": "key-word",
+  "highlightColour": "&H0000D7FF",
+  "animation": "word-pop",
+  "position": "lower-third",
+  "styleLine": "Style: Main,Inter SemiBold,72,&H00FFFFFF,&H00FFFFFF,&H00000000,&H99000000,0,0,0,0,100,100,0,0,3,18,0,2,80,80,520,1"
+}
