@@ -1,8 +1,10 @@
 # nastia-stack
 
-The Claude skills I use every week as a product designer who builds with AI agents: marketing strategy, game loops, iPhone game feel, honest reviews, a shared work log, recaps, hackathons, subtitles and post cards.
+**Not 500 prompts. Nine Claude skills I actually run every week.**
 
-For: designers, founders and creators who run their own product and content with Claude Code or claude.ai.
+I'm a product designer who builds with AI agents. These are the skills behind that work: the growth method I tested on a personal account that went from zero to 25M+ views in its first 14 months, a critic that tells me what's weakest before anyone else does, game loops and iPhone game feel for the apps I design, and the small tools that keep many agent sessions in order. Each one is a single folder with steps and a self-check, so you can take one and leave the rest.
+
+For designers, founders and creators who run their own product and content with Claude Code or claude.ai.
 
 ## Start in two minutes
 
@@ -42,6 +44,8 @@ Release work for iPhone apps lives in [app-release-kit](https://github.com/angri
 
 ## Credits
 
-Made by [Nastia Gritsay](https://github.com/angritsay). The growth cheat sheets condense well-known consumer psychology and memory research and what I learned building a creator account; the rest comes from shipping an iPhone game and a course with AI agents.
+Made by [Nastia Gritsay](https://github.com/angritsay). The growth cheat sheets condense well-known consumer psychology and memory research and what I learned growing an account from zero; the rest comes from shipping an iPhone game and a course with AI agents.
+
+If one skill earns a place in your setup, a ⭐ helps others find it. More kits like this: [my GitHub](https://github.com/angritsay).
 
 Code under MIT, written method under CC BY 4.0. See `LICENSE` and `LICENSE-docs.md`.
