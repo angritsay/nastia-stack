@@ -1,6 +1,6 @@
 # nastia-stack
 
-The Claude skills I use every week as a product designer who builds with AI agents: marketing strategy, game loops, iPhone game feel, honest reviews, a shared work log, recaps, hackathons and subtitles.
+The Claude skills I use every week as a product designer who builds with AI agents: marketing strategy, game loops, iPhone game feel, honest reviews, a shared work log, recaps, hackathons, subtitles and post cards.
 
 For: designers, founders and creators who run their own product and content with Claude Code or claude.ai.
 
@@ -22,12 +22,14 @@ For: designers, founders and creators who run their own product and content with
 | `skills/days-recap` | You want a day-by-day story of the last few days, and a version for a partner |
 | `skills/hackathon-kit` | You pick hackathons by your odds and plan an entry backwards from the deadline |
 | `skills/read-along-subtitles` | You burn styled subtitles into a talking-head video with ffmpeg |
+| `skills/card-studio` | You make post cards or Stories in one style from a JSON file: photo with a native window, big number, or list |
 
 | Other folders | What |
 | --- | --- |
 | `templates/` | Work log, hackathon submission, subtitle style |
+| `tools/card-studio/card_studio.py` | Renders the cards with headless Chrome; Python standard library only (Pillow optional) |
 | `prompts/evening-digest.md` | A scheduled task that turns the work log into a digest each evening |
-| `examples/tidepool` | A Growth Brief, a critic review and a week of work log for a made-up swim app |
+| `examples/tidepool` | A Growth Brief, a critic review, a week of work log and three rendered cards for a made-up swim app |
 
 Release work for iPhone apps lives in [app-release-kit](https://github.com/angritsay/app-release-kit); from-call-to-PRD work lives in [meeting-to-prd](https://github.com/angritsay/meeting-to-prd).
 

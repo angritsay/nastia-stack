@@ -1,0 +1,31 @@
+[
+  {
+    "id": "calm-window",
+    "layout": "photo",
+    "rubric": "forecast",
+    "date": "14 Dec",
+    "photo": "sea.jpg",
+    "headline": "Calm water\nat 7 am",
+    "size": 140,
+    "window": {"type": "notes", "title": "Carcavelos, tomorrow", "text": "Calm 7 to 9 am. Swell back after 11. Water 15 °C."}
+  },
+  {
+    "id": "alerts-number",
+    "layout": "number",
+    "rubric": "inside Tidepool",
+    "date": "14 Dec",
+    "headline": "New swimmers who turn on alerts",
+    "grey": "in their first week, June cohort.",
+    "number": "41%",
+    "takeaway": "Up from 18% after we moved the ask to the moment you save your first beach."
+  },
+  {
+    "id": "before-you-swim",
+    "layout": "list",
+    "format": "story",
+    "rubric": "checklist",
+    "headline": "Before you swim",
+    "grey": "in winter",
+    "items": ["Check the calm window, not just the waves", "Swim along the shore, never out", "Tell someone your beach and time", "Get out at the first shiver"]
+  }
+]

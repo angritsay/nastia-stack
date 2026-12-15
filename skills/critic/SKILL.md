@@ -1,6 +1,6 @@
 ---
 name: critic
-description: Use when you want an honest outside review of a product, screen, copy, pitch or plan, from someone who never saw it being made, and then a fix pass. Also when you say "be blunt", "what's wrong with this" or "review it as a skeptical buyer".
+description: Use when you want an honest outside review of a product, screen, copy, pitch or plan, from someone who never saw it being made, and then a fix pass. Also when you say "be blunt", "what's wrong with this", "review it as a skeptical buyer" or "give me a kill test".
 ---
 
 # Independent critic
@@ -36,6 +36,7 @@ Review as the persona the owner names, or pick the one closest to the real audie
    - **Should**: hurts, and they will notice.
    - **Nice**: polish.
    - **Bottom line**: two sentences: the verdict and the one fix that changes it most.
+   - For a plan, a launch or a bet, add **The case for** and **The case against** (three lines each, the strongest version of both) and a **Kill test**: a date, a number the owner can check, and what to do if it is missed. For example: "By 31 March, fewer than 50 paid signups from the launch post: stop paid ads and test a new offer." Base the number on what the owner tells you; say when it is a guess.
 3. **Stop.** Show the review. Don't fix anything until the owner says which points to take.
 4. **Fix pass.** For each point the owner takes, make the change, then re-read as the same persona and say whether the point is closed.
 
@@ -43,4 +44,5 @@ Review as the persona the owner names, or pick the one closest to the real audie
 
 - The verdict is the first sentence.
 - Every Must names a place and a fix.
+- A plan or a bet has a kill test with a date and a number.
 - Nothing was changed before the owner chose.
